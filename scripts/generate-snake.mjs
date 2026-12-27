@@ -211,11 +211,10 @@ function render(calendar) {
     return animation ? `<rect ${box}>${animation}</rect>` : `<rect ${box}/>`;
   }
 
-  const cells = activeCells.map(({ id, level }) => cell(id, levelColors[level]));
-  const eaten = activeCells.map(({ id, level }) => {
+  const cells = activeCells.map(({ id, level }) => {
     const hit = lead + (firstArrival.get(id) / step) * secondsPerCell;
     const fill = levelColors[level];
-    return cell(id, fill, `<animate attributeName="fill" ${repeat} values="${fill};${fill};#9ACDFF;${levelColors[0]};${levelColors[0]};${fill}" keyTimes="${keyTimes(0, hit, hit + 0.07, hit + 0.32, resetStart, duration)}"/>`);
+    return cell(id, fill, `<animate class="animation" attributeName="fill" ${repeat} values="${fill};${fill};#9ACDFF;${levelColors[0]};${levelColors[0]};${fill}" keyTimes="${keyTimes(0, hit, hit + 0.07, hit + 0.32, resetStart, duration)}"/>`);
   });
   const dots = Array.from({ length: dotCount }, (_, index) => {
     const fraction = index / Math.max(1, dotCount - 1);
@@ -253,7 +252,6 @@ function render(calendar) {
     <rect x="16" y="17" width="668" height="142" rx="17" fill="#080C12" fill-opacity=".34" stroke="#315779" stroke-opacity=".85"/>
     <rect x="${number(left)}" y="${number(top)}" width="${number(gridWidth)}" height="${number(gridHeight)}" fill="url(#grid)"/>
     <g>${cells.join('\n')}</g>
-    <g class="animation">${eaten.join('\n')}</g>
     <g class="animation" opacity="0">
       <animate attributeName="opacity" ${repeat} values="0;1;1;0;0" keyTimes="${keyTimes(0, 0.35, tailEnd, fadeOut, duration)}"/>
       ${dots.join('\n')}

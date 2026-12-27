@@ -11,7 +11,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=Yashzz26&label=PROFILE%20VIEWS&color=9d7cff&style=flat-square" alt="Profile views" />
 </div>
-<> ABOUT ME </>
+## <> ABOUT ME </>
 
 Hello! I'm **Yash Bhadane**, a third-year undergraduate student pursuing **Artificial Intelligence & Data Science** at D. Y. Patil College of Engineering, Akurdi.
 
@@ -42,10 +42,10 @@ An elegant e-commerce storefront focused on product discovery and a refined shop
 
 🌐 <a href="https://jewellery-frontend-zeta.vercel.app/">Live Website</a> · E-commerce · Frontend
 </td>
-<td width="50%" valign="top">💪 IronPeak Gym ↗
+<td width="50%" valign="top">💪 <a href="https://ironcore-gym-staging.vercel.app/">IronPeak Gym ↗</a>
 A high-energy gym web experience with clear plans, strong visual hierarchy, and conversion-focused UI.
 
-🌐 Live Website · Product UI · Frontend
+🌐 <a href="https://ironcore-gym-staging.vercel.app/">Live Website</a> · Product UI · Frontend
 </td>
 </tr>
 <tr>
@@ -73,10 +73,10 @@ IN DEVELOPMENT · Full-stack · Live link not yet provided
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">🧊 Cubex — 3D Cube Experience ↗
+<td width="50%" valign="top">🧊 <a href="https://playcubex.vercel.app/">Cubex — 3D Cube Experience ↗</a>
 Interactive 3D cube project built with Three.js, Vite and JavaScript, featuring cube rotation, solving, scanning, practice and history tools.
 
-SOURCE CODE · Three.js · JavaScript · 3D
+🌐 <a href="https://playcubex.vercel.app/">Live Website</a> · Three.js · JavaScript · 3D
 </td>
 <td width="50%" valign="top">🤖 E-commerce Customer Segmentation
 Academic machine-learning project using K-Means++ on the Mall Customers dataset to identify meaningful customer groups.
@@ -99,52 +99,32 @@ ACADEMIC ML PROJECT · Python · Scikit-learn
 ### Backend Development
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,api,jwt&amp;theme=dark" alt="Node.js, Express.js, REST APIs and JWT" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" alt="Node.js and Express.js" />
 </p>
 
 ### Databases & Services
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=mongodb,firebase,sqlite,mysql,postgresql&amp;theme=dark" alt="MongoDB, Firebase, SQLite, MySQL and PostgreSQL" />
-</p>
-
-### AI Development Tools
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=githubcopilot,cursor,claudecode,gemini,antigravity,chatgpt&amp;theme=dark" alt="GitHub Copilot, Cursor, Claude Code, Google Gemini, Google Antigravity and ChatGPT" />
+  <img src="https://skillicons.dev/icons?i=mongodb,firebase,sqlite,mysql,postgres&amp;theme=dark" alt="MongoDB, Firebase, SQLite, MySQL and PostgreSQL" />
 </p>
 
 ### AI & Data Science
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,scikitlearn,jupyter,pytorch,tensorflow&amp;theme=dark" alt="NumPy, pandas, scikit-learn, Jupyter, PyTorch and TensorFlow" />
-</p>
-
-### Data Visualization
-
-<p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=matplotlib,seaborn,plotly&amp;theme=dark" alt="Matplotlib, Seaborn and Plotly" />
-</p>
-
-### DSA & Problem Solving
-
-<p>
-  <a href="https://leetcode.com/Yashzz26/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=leetcode&amp;theme=dark" alt="Yashzz26 on LeetCode" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=scikitlearn,pytorch,tensorflow&amp;theme=dark" alt="scikit-learn, PyTorch and TensorFlow" />
 </p>
 
 ### Developer Tools & Deployment
 
 <p>
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,vscode,postman,vercel,githubactions,docker,jest&amp;theme=dark" alt="Git, GitHub, VS Code, Postman, Vercel, GitHub Actions, Docker and Jest" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,githubactions,docker,jest&amp;theme=dark" alt="Git, GitHub, VS Code, Postman, Vercel, GitHub Actions, Docker and Jest" />
 </p>
 
 🧠 LeetCode Dashboard
 
 <div align="center">
   <a href="https://leetcode.com/Yashzz26/">
-    <img src="https://leetcard.jacoblin.cool/Yashzz26?theme=dark&font=Baloo&border=0" alt="Yashzz26 LeetCode solved problems by difficulty and ranking" width="60%" />
+    <img src="https://leetcard.jacoblin.cool/Yashzz26?theme=dark&font=Baloo&border=0" alt="Yashzz26 LeetCode solved problems by difficulty and ranking" width="90%" />
   </a>
 </div>🔗 Connect With Me
 <div align="center">
